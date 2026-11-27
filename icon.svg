@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="sea" cx="40%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#5fd6e2"/>
+      <stop offset=".55" stop-color="#18a4b6"/>
+      <stop offset="1" stop-color="#0a5d6e"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0b8"/>
+      <stop offset=".55" stop-color="#ffc94d"/>
+      <stop offset="1" stop-color="#d98a12"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#sea)"/>
+  <circle cx="32" cy="32" r="22.5" fill="#fffaf0" stroke="url(#gold)" stroke-width="4.5"/>
+  <circle cx="32" cy="32" r="17" fill="none" stroke="#e7d4a6" stroke-width="1.4"/>
+  <path d="M32 10.5 L36.6 32 L32 35 L27.4 32 Z" fill="#e0464f"/>
+  <path d="M32 53.5 L27.4 32 L32 29 L36.6 32 Z" fill="#1b2a4a"/>
+  <path d="M10.5 32 L32 27.6 L34.4 32 L32 36.4 Z" fill="#1b2a4a" opacity=".45"/>
+  <path d="M53.5 32 L32 36.4 L29.6 32 L32 27.6 Z" fill="#1b2a4a" opacity=".45"/>
+  <circle cx="32" cy="32" r="3.4" fill="url(#gold)" stroke="#b06b00" stroke-width=".8"/>
+</svg>
